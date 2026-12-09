@@ -2,3 +2,12 @@
 *.zip
 .obsidian/workspace*.json
 .obsidian/cache
+# never commit secrets, even by accident
+.env
+.env.*
+*.pem
+*.key
+*.p12
+id_rsa*
+id_ed25519*
+*credentials*.json
