@@ -41,13 +41,13 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - Jobs run in the cloud while you sleep: your app data pulled in, your notes tidied, your page rebuilt.
 - You open one page each morning. Everything that needs you is on it, with a recommendation, and you can answer it right there.
 
-**How long it takes.** Getting the kit and the core (recipes 1 to 5) is one afternoon. The rest (recipes 6 to 10: connectors and skills, scheduled jobs, the daily page, artifacts, keeping it true) is added one piece at a time over a few weeks, each piece in under an hour.
+**The order.** Get the kit, then do the core (recipes 1 to 5) first: that gives you a working brain. The rest (recipes 6 to 10: connectors and skills, scheduled jobs, the daily page, artifacts, keeping it true) can be added one piece at a time, whenever you are ready.
 
 **How to use this guide.**
 - Every box marked "Say to Claude" is the exact message to send. Press Copy, paste it into Claude, send it.
 - Anything in [square brackets] is yours to fill in before you send, like [your-github-username].
 - Get the starter kit first (below), then do the recipes in order. Each one starts with what it needs from the ones before.
-- From recipe 4 on, start each recipe in a fresh chat inside your Simonides project (recipe 3 creates it). The brain holds what was done; a fresh chat catches up from the files.
+- From recipe 4 on, start each recipe in a fresh chat or thread inside your Simonides project (recipe 3 creates it). A thread is simply a chat inside a project that does one piece of work. In the newer Projects you do not open it yourself: send the kickoff prompt to the project's main conversation and say "start a thread for this", and Claude opens it. In a classic project, start a new chat in it. Either way, the brain holds what was done; a fresh chat or thread catches up from the files.
 - When a step says "in the Code tab", open the Claude desktop app and click Code at the top (beside Chat). That is Claude Code, where Claude can run steps on your computer. Under the message box, set the environment to Local (not Cloud) and pick your Simonides folder, so the work lands on your machine.
 - Claude will sometimes ask a question or ask you to approve something (a sign-in, a permission, a file). That is normal. Answer it and carry on.
 - A recipe is finished when its "Done when" check passes. Tick it off and move on.
@@ -61,9 +61,9 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 > **Say to Claude:** First check that my GitHub repository [your-github-username]/simonides is private; if it is public, stop and give me the clicks to make it private. Then clone it to ~/Simonides. If this computer needs git or a GitHub sign-in first, set them up without an administrator password (the Mac's own pop-up installs the command line tools; the GitHub CLI can go in my home folder and sign me in through the browser) and give me the exact clicks; I do not use a terminal. Then read ~/Simonides/_BUILD-GUIDE.md and ~/Simonides/START-HERE.md and personalise the kit: ask me for my worlds (the areas of my life and work I want notes grouped by, for example personal, work, side-project), my time zone, and any client folders I want kept off every page. Fill in my GitHub username, worlds, time zone and today's date wherever the kit has a square-bracket blank for them, and leave the other blanks (the page link, the one-minute version, the Installed dates) for the recipes that fill them. Add the client folders to the PRIVATE list in systems/simonides-daily-dashboard/vault-tree.py, commit and push, and show me what changed.
 
-4. Go to recipe 1. Its first step adds your Simonides folder to a chat; send the kickoff prompt below in that chat once the folder is added.
+4. Go to recipe 1. It starts in the Code tab on your Simonides folder; send the kickoff prompt below there first.
 
-**The kickoff prompt.** Send this at the start of every chat you use for a recipe, once the chat can see your Simonides folder (recipe 1 shows how; from recipe 3 on, the project does it for you; in the Code tab, pick the folder). It turns Claude into a guide that walks you through the recipe one step at a time, instead of improvising. The guide is in your Simonides as _BUILD-GUIDE.md, so Claude reads it from there.
+**The kickoff prompt.** Send this as the first message of every recipe, in the place that recipe's "Where" line names: the Code tab on your Simonides folder for recipes 1 to 3 and 5, a new chat or thread in your Simonides project for the rest. It turns Claude into a guide that walks you through the recipe one step at a time, instead of improvising. The guide is in your Simonides as _BUILD-GUIDE.md, so Claude reads it from there.
 
 > **Say to Claude:** I am building my Simonides, a second brain for Claude, from the starter kit, by following _BUILD-GUIDE.md in my Simonides. Read it first. We are on recipe [number]. Walk me through it one step at a time: do the technical parts yourself, give me the exact clicks for anything only I can do, ask me only for my own details, and tell me when the recipe's "Done when" check passes. The kit already holds the files the recipes use: check them and make them mine, and never create a second copy of anything. Never skip a step, and never invent your own folder names or rules.
 
@@ -72,7 +72,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 ## Ingredients: what you need before you start
 
 **Accounts and apps**
-- A paid Claude plan and the Claude desktop app on your computer. This guide uses chats, projects (a saved setup so every chat in it is wired to the brain), skills, connectors, artifacts, the Code tab (where Claude does technical steps on your machine) and scheduled tasks (jobs that run in the cloud on a timer). If one of them is missing from your app, check what your plan includes in Settings.
+- A paid Claude plan and the Claude desktop app on your computer. This guide uses chats, projects (a saved setup so every chat in it is wired to the brain), skills, connectors, artifacts, the Code tab (where Claude does technical steps on your machine) and scheduled tasks (jobs that run in the cloud on a timer). If one of them is missing from your app, check what your plan includes in Settings. The newer Projects, with threads, are in beta and rolling out on Pro, Max, Ultra, Team and Enterprise plans (on Team and Enterprise an owner turns them on), so you may not have them yet. A classic project works for every step in this guide.
 - A free GitHub account. GitHub is where your copy of the kit lives as a private repository, the single true copy of your Simonides.
 - A Mac or a PC that is on when you work. Nothing has to stay on all the time; the cloud does the overnight work. The steps show a Mac; on a PC, ask Claude for the Windows version of the same step.
 
@@ -104,7 +104,8 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - Clone and pull: download a copy of a repository, and fetch the latest changes into it.
 - Script: a small program that does one job; the kit has a few, and Claude runs them for you. You never edit them.
 - Log: a file where a background job writes what it did, so you can check it.
-- Project: a saved setup in Claude so every chat inside it starts wired to your brain.
+- Project: a saved setup in Claude so every chat inside it starts wired to your brain. There are two kinds: classic projects (a set of chats) and the newer Projects (one main conversation that starts threads for you).
+- Thread: a chat inside one of the newer Projects that does one piece of work. You ask the project's main conversation and it starts the thread.
 - Code tab: Code at the top of the Claude desktop app, beside Chat. It runs Claude Code, which can run steps on your computer (Local) or in the cloud (Cloud).
 - Connector: a plug that lets Claude read and act in another app.
 - Skill: a saved procedure Claude follows when you say a trigger phrase.
@@ -115,25 +116,29 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 1: the folder
 
+**Where.** Code tab: click Code at the top of the Claude desktop app, set Local under the message box and pick your Simonides folder.
+
 **Why.** Everything sits on one folder with a fixed shape. The kit gives you the shape; this recipe puts it in front of Claude and shows you your way round it.
 
-**You need.** The starter kit on your computer (Start here), ten minutes.
+**You need.** The starter kit on your computer (Start here).
 
 **Steps**
-1. In the Claude desktop app, click the + beside the message box, choose Add folder, and pick the Simonides folder in your home folder (on a Mac: Macintosh HD → Users → you → Simonides). Keep it out of iCloud, Dropbox and OneDrive; those fight with GitHub.
+1. Open the Claude desktop app and click Code at the top. Under the message box, set the environment to Local, then click the folder control beside it and pick the Simonides folder in your home folder (on a Mac: Macintosh HD → Users → you → Simonides). Keep it out of iCloud, Dropbox and OneDrive; those fight with GitHub.
 2. Ask Claude to show you round. Say:
 
 > **Say to Claude:** Show me my Simonides folder as a tree. In one line each, tell me what every folder is for, using its README.md. Then tell me in plain words what CLAUDE.md, _CONVENTIONS.md and _TEMPLATE.md do, and which files I will never need to open myself.
 
 3. Read this line back to yourself, it is the whole map: context is my world, people and organisations are who I know, projects are what I am doing, records are what happened, systems are how it runs, library is what I have read, daily is the diary.
 
-**Done when.** You ask "what is in my Simonides folder?" in a new chat with the folder added, and Claude answers from the files.
+**Done when.** You ask "what is in my Simonides folder?" in a new Code tab session on that folder, and Claude answers from the files.
 
 ## Recipe 2: the rules
 
+**Where.** Code tab: Local, your Simonides folder (the same as recipe 1).
+
 **Why.** The rules file is what makes fifty future chats behave like one librarian. Claude reads it before filing anything. The kit's rules are a strong start; this recipe makes them yours.
 
-**You need.** Recipe 1, twenty minutes.
+**You need.** Recipe 1.
 
 **Steps**
 1. Check your worlds. They are the "scope" label on every note, set when you personalised the kit. Mine are personal plus one for each business I run. Change them any time by saying so.
@@ -147,12 +152,14 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 3: teach every chat where the brain is
 
+**Where.** Code tab first (Local, your Simonides folder), then the Claude app: Projects to create the project, Customize to install the skill. Each step says which.
+
 **Why.** The folder is useless if a chat does not know it exists. Three small pieces, all already in the kit, make every chat, every project and every Code session find it on their own.
 
-**You need.** Recipes 1 and 2, fifteen minutes.
+**You need.** Recipes 1 and 2.
 
 **Steps**
-1. Get the project text ready. In the chat with your folder added, say:
+1. Get the project text ready. In the Code tab (Local, Simonides folder), say:
 
 > **Say to Claude:** Show me the text in ~/Simonides/_PROJECT_INSTRUCTIONS.md that goes into a Claude project's Instructions, exactly as it is, ready for me to copy.
 
@@ -167,7 +174,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 > **Say to Claude:** Copy the block between the two --- lines in ~/Simonides/_CLAUDE-CODE.md into ~/.claude/CLAUDE.md, keeping anything already in that file and replacing only an older copy of this block. Show me the result.
 
-**Done when.** You open a brand new chat in the Simonides project, ask "what is in my Simonides and what are its rules?" and it reads the folder without being told where it is.
+**Done when.** You open a brand new chat or thread in the Simonides project, ask "what is in my Simonides and what are its rules?" and it reads the folder without being told where it is.
 
 **Later, when your work grows: more than one project.** Optional. One Simonides project is enough to start. When your chats get crowded, give each big area of your life its own project (for example one per business, plus one for personal), all reading the same brain. Keep it to a handful; a project per company or life area changes rarely, a project per product changes often.
 1. Create the new project, paste the same text from ~/Simonides/_PROJECT_INSTRUCTIONS.md into its Instructions, and add the same Simonides folder in its Context panel. In the Code tab or a cloud chat, attach your simonides repository instead.
@@ -177,9 +184,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 4: the first captures
 
+**Where.** A new chat or thread inside your Simonides project (made in recipe 3). In the newer Projects, ask the project's main conversation to start a thread for it. From here on, this is where most of the work happens.
+
 **Why.** The brain gets better the more it knows. These first notes are what every later post, deck and answer draws on. Do them in your own words, out loud if you like; voice dictation works well.
 
-**You need.** Recipe 3, an hour, your real material.
+**You need.** Recipe 3 and your real material.
 
 **Steps**
 1. Who you are. Say:
@@ -216,9 +225,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 5: keep it in sync
 
+**Where.** Code tab: Local, your Simonides folder. It installs something on your computer, so it has to run there.
+
 **Why.** Your Simonides already lives on GitHub: that is where your copy of the kit came from. This recipe keeps your computer and GitHub identical without you thinking about it, so every version is kept, nothing is ever lost, and cloud jobs can read and write it with no computer on.
 
-**You need.** Recipes 1 to 4, the Code tab, half an hour.
+**You need.** Recipes 1 to 4.
 
 **Steps**
 1. Install the auto-sync. The script is already in the kit. In the Code tab (your computer, Simonides folder), say:
@@ -238,6 +249,8 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 6: connectors and skills
 
+**Where.** The Claude app: Customize → Connectors for the apps, then a chat or thread in your Simonides project for the skill.
+
 **Why.** Connectors let Claude read and act in your tools. Skills let you say one phrase and get a repeatable job done. Together they turn the brain from a filing cabinet into something that works.
 
 **You need.** Recipe 5, and one tool you would like Claude to reach.
@@ -256,9 +269,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 7: scheduled jobs in the cloud
 
+**Where.** A new chat or thread in your Simonides project, with your GitHub repositories attached (step 2 shows how). The jobs themselves run in the cloud.
+
 **Why.** This is where the brain starts working for you. A scheduled task is a saved instruction that runs on a timer in the cloud: it opens your Simonides on GitHub, does its work, saves and sends it back. No computer has to be on.
 
-**You need.** Recipe 5, a chat, about thirty minutes.
+**You need.** Recipe 5.
 
 **Steps**
 1. List your code projects, if you have any: websites, apps or tools you build in a coding tool (Claude Code, Lovable or anything else), each in its own GitHub repository. The daily tidy will read what changed in each one every morning and show it on your daily page under Code projects. No code projects? Skip to step 2. In a chat in your Simonides project, say:
@@ -295,9 +310,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 8: the daily page
 
+**Where.** A chat or thread in your Simonides project. Then the Claude sidebar, to pin the page.
+
 **Why.** Without this you have to go looking. With it, one pinned page tells you what ran, what was done for you and what needs a decision, every morning, at the same link. You can answer right on the page.
 
-**You need.** Recipe 7 running, fifteen minutes. The page is already in your kit, showing sample data.
+**You need.** Recipe 7 running. The page is already in your kit, showing sample data.
 
 **Steps**
 1. Publish the page. In a chat in your Simonides project, say:
@@ -316,9 +333,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 9: artifacts, the things you make
 
+**Where.** Any chat or thread in your Simonides project.
+
 **Why.** Not everything you make is a note. A deck, a dashboard, an interactive tool, a one-page explainer: Claude builds these as artifacts, pages it hosts at their own private link. The brain has to know about every one of them, or they get lost the way files in a downloads folder get lost.
 
-**You need.** Recipes 5 and 7. Any chat.
+**You need.** Recipes 5 and 7.
 
 **Steps**
 1. Check the index is complete. The kit has projects/artifacts-index.md. Say:
@@ -336,9 +355,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 ## Recipe 10: keep it true
 
+**Where.** A chat or thread in your Simonides project.
+
 **Why.** A brain that grows every day also drifts: a fact goes stale, a guess about you gets treated as true, a count is different every time Claude reads it. Four pieces keep it honest, and all four came with the kit: a checker, a confirm queue, a plain explainer and a monthly audit.
 
-**You need.** Recipes 7 and 8 running, half an hour.
+**You need.** Recipes 7 and 8 running.
 
 **Steps**
 1. Meet the checker, so every number comes from a script and not from Claude counting by eye (counting by reading gives a different total each time; a script gives the same one). The tidy already runs it every morning. Say:
@@ -352,7 +373,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 4. The monthly audit is already in the tidy. It starts once you have a month of daily notes; from then on, on the 2nd of each month it reads every note against what is true today, fixes stale facts in place, never deletes, and puts the questions only you can answer under Needs you (kept in records/audit-open-items.md). Nothing to set up; answer its questions when they appear.
 
-**Done when.** The tidy's report quotes the checker's numbers and the confirm queue's count (zero is fine on a new Simonides), and you can read the explainer to someone in a minute.
+**Done when.** The tidy's report quotes the checker's numbers and the confirm queue's count (zero is fine on a new Simonides), and you can read the explainer's one-minute version out loud to someone and it makes sense.
 
 ## Serve: the daily loop
 
