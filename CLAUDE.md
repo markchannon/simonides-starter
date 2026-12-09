@@ -37,6 +37,7 @@ Context is my world · people and organisations are who I know · projects are w
 - [[frameworks]]: index of my methods.
 - [[confirm-queue]]: things Claude has guessed about me, waiting for me to confirm.
 - systems/simonides-checks.py: the checker. Every count comes from it.
+- systems/claude-threads.py and records/claude-threads/index.md: what each chat produced, across all my Claude projects.
 - [[tidy-task-prompt]]: the exact prompt of the daily tidy task, with its version. The task is a copy.
 - systems/simonides-daily-dashboard/: my Daily page and its tree script.
 - systems/simonides-autosync/: the background sync between this folder and GitHub.

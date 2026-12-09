@@ -22,6 +22,8 @@ _Starter text from the Simonides starter kit. Claude rewrites it in recipe 5 and
 
 **Safe and in sync.** The folder lives on GitHub as a private repository. My computer keeps its copy level every five minutes, and every version is kept.
 
+**Thread records.** When a chat in any of my Claude projects produces something lasting, it leaves a short record in records/claude-threads/, so my other projects can see what was done. The daily tidy keeps an index of them.
+
 **Code projects.** Websites, apps and tools I build in a coding tool live in their own GitHub repositories, listed in systems/code-projects.md. The daily tidy reads what changed in each one and shows it on my Daily page, with a question when it cannot see one.
 
 **The one-minute version.** [Claude writes this in recipe 5.]

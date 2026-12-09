@@ -15,11 +15,24 @@ _Your copy of the guide your Simonides was built from. Add a line to the right r
 
 # Build your own Simonides
 
-_From nothing to a working second brain that Claude actually uses, start to finish. Written for someone who does not write code and does not want to: you talk to Claude, and Claude does the technical parts. You start from the starter kit, a ready-made, empty Simonides on GitHub, and the recipes set it up one part at a time. Every step has the exact words to send, ready to copy. Follow the recipes in order and you finish with the full system: a private brain that learns about you every day, jobs that look after it while you sleep, and one page each morning that tells you what was done and what needs you. Everything here comes from the author's own system, which runs every day. Where it says "mine", that is the author's own setup; yours will grow its own way._
+_From nothing to a working second brain that Claude actually uses, start to finish._
+
+- **Who it is for.** Anyone who wants Claude to know them and work better for them. No code needed: you talk to Claude, and Claude does the technical parts.
+- **Where you start.** The starter kit, a ready-made, empty Simonides on GitHub.
+- **How it works.** The recipes set it up one part at a time. Every step has the exact words to send, ready to copy.
+- **What you finish with.** Follow the recipes in order and you finish with the full system: a private brain that learns about you every day, jobs that look after it while you sleep, and one page each morning that tells you what was done and what needs you.
+- **Where it comes from.** Everything here comes from the author's own system, which runs every day.
+- **Mine and yours.** Where it says "mine", that is the author's own setup; yours will grow its own way.
 
 ## Start here: what you end up with
 
-**The dish.** One private folder of plain-text notes that holds everything about you and your work: who you are, who you know, what you are doing, what happened, how you do things. Claude reads it before it answers and writes to it when you say "remember this". It lives on GitHub so it works from any machine or from the cloud, tidies itself every morning, and gives you one page a day that says what ran overnight and what needs a decision from you.
+**The dish.** One private folder of plain-text notes that holds everything about you and your work.
+
+- **What it holds.** Who you are, who you know, what you are doing, what happened, how you do things.
+- **Claude uses it.** Claude reads it before it answers and writes to it when you say "remember this".
+- **Works anywhere.** It lives on GitHub, so it works from any machine or from the cloud.
+- **Tidies itself.** It tidies itself every morning.
+- **One page a day.** It gives you one page a day that says what ran overnight and what needs a decision from you.
 
 **What it feels like once it is running.**
 - You say "remember this" and paste anything. It is filed, tagged and linked for you. You never organise.
@@ -81,6 +94,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - Markdown: a plain text file with simple headings and links. Any app can read it in ten years.
 - Frontmatter: a short label block at the top of each note (title, type, tags, dates).
 - Wikilink: a link between two notes, written `[[like-this]]`.
+- Thread record: a short note a chat leaves in your Simonides when it finishes something lasting, so your other Claude projects can see what was done.
 - Repository (repo): a folder that GitHub keeps every version of. Your Simonides is one repository.
 - Git: the tool that saves versions of a folder and sends them to GitHub. Claude runs it for you.
 - CLI (command-line tool): a program you type commands into instead of clicking. Claude uses a few; you never have to.
@@ -154,6 +168,12 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 > **Say to Claude:** Copy the block between the two --- lines in ~/Simonides/_CLAUDE-CODE.md into ~/.claude/CLAUDE.md, keeping anything already in that file and replacing only an older copy of this block. Show me the result.
 
 **Done when.** You open a brand new chat in the Simonides project, ask "what is in my Simonides and what are its rules?" and it reads the folder without being told where it is.
+
+**Later, when your work grows: more than one project.** Optional. One Simonides project is enough to start. When your chats get crowded, give each big area of your life its own project (for example one per business, plus one for personal), all reading the same brain. Keep it to a handful; a project per company or life area changes rarely, a project per product changes often.
+1. Create the new project, paste the same text from ~/Simonides/_PROJECT_INSTRUCTIONS.md into its Instructions, and add the same Simonides folder in its Context panel. In the Code tab or a cloud chat, attach your simonides repository instead.
+2. That is all. A project cannot see another project's chats, so the instructions already tell every chat to leave a short thread record in records/claude-threads/ when it finishes something lasting. The daily tidy (recipe 7) keeps an index of them, so any project can ask "what did my other projects do this week?"
+
+> **Say to Claude:** Read records/claude-threads/index.md and _CONVENTIONS.md section 9 in my Simonides. Tell me in plain words what my other Claude projects have produced recently, grouped by project, and link the records.
 
 ## Recipe 4: the first captures
 

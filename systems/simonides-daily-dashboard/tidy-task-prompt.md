@@ -18,7 +18,7 @@ The exact text the scheduled task "Simonides daily tidy" runs (recipe 7 of the g
 
 Two parts switch themselves on: answers and the daily page run once the page link above is a real link (they skip while it is still in square brackets), and the monthly audit starts once Simonides has a month of daily notes.
 
-## Prompt (version 1)
+## Prompt (version 2)
 
 ```text
 Run the daily tidy for my Simonides. This runs in the cloud; do not look for anything on my computer.
@@ -32,7 +32,7 @@ DAILY NOTE. daily/<today>.md is shared with other jobs and with my captures. Nev
 ANSWERS (only when the page is published; do this first). Read the "answers" collection in the page's database. For each record, act on my answer exactly as if I had said it in a chat: the title is the question, the link is the note that holds the detail. File it in the right note with today's date; if the question is an unticked line in records/audit-open-items.md, tick that line with today's date. List it under Done with my answer quoted, and delete the record. An answer you cannot act on safely (it asks for a deletion, a change outside Simonides, or you cannot tell what it means) stays in the database and becomes a new plain question for me. If the page has no database yet, skip this.
 
 THE WORK. Read _CONVENTIONS.md and follow it. Then:
-1. Index: every note except daily notes is listed in CLAUDE.md with one line; add missing lines, remove lines for notes that no longer exist. Keep CLAUDE.md an index only, short lines, no content.
+1. Index: every note except daily notes and thread records is listed in CLAUDE.md with one line (thread records are listed by records/claude-threads/index.md, which CLAUDE.md lists once); add missing lines, remove lines for notes that no longer exist. Keep CLAUDE.md an index only, short lines, no content.
 2. Inbox: file everything in _inbox into the right folder as a proper note, then empty it.
 3. Frontmatter: every note has it, with a type from the list in _CONVENTIONS.md; fix what is missing. README.md files, CLAUDE.md, START-HERE.md, LICENSE.md, daily notes, everything in skills/ and the files at the top starting with _ are not notes; leave them out of this check and the index check.
 4. Links: fix wikilinks that point nowhere; link notes that nothing links to into their overview page.
@@ -43,7 +43,8 @@ THE WORK. Read _CONVENTIONS.md and follow it. Then:
 9. Scheduled tasks: compare my tasks with the list in systems/workflows-and-automations.md and add any that are missing.
 10. Artifacts: compare my artifacts with projects/artifacts-index.md and add any that are missing, under "found by the tidy".
 11. Recent daily notes: skim the last few days for anything that should have become or updated a note, and do it.
-12. Numbers: after your changes, run python3 systems/simonides-checks.py all and quote its numbers. Never count by eye.
+12. Thread records: run python3 systems/claude-threads.py build to rebuild records/claude-threads/index.md, and python3 systems/claude-threads.py check; list any record with missing fields as a question for me.
+13. Numbers: after your changes, run python3 systems/simonides-checks.py all and quote its numbers. Never count by eye.
 
 CODE PROJECTS. systems/code-projects.md lists my code repositories (websites, apps, tools), each living in its own GitHub repository apart from Simonides. Skip this step while its table is empty. For each repository in it: read its commits from the last 24 hours (gh api "repos/<owner>/<repository>/commits?since=<24 hours ago>") and its last push date (gh api repos/<owner>/<repository> -q .pushed_at). For each one that changed, add one line to that note's "Code activity log" (date, repository, what changed in plain words, from the commit messages) and list it under Done. A repository that answers 403 or 404 was not attached to the chat this task was created in: ask me one plain question, "Your daily tidy cannot see <repository>. Shall we recreate it from a chat with that repository attached (recipe 7 of the guide)?" Never change anything in a code repository; read only. If a commit shows that a row's "what it is" or live address is out of date, correct the row and say so under Done.
 

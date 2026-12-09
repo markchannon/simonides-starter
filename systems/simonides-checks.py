@@ -30,7 +30,7 @@ def is_note(path):
     if not path.endswith(".md"):
         return False
     name = os.path.basename(path)
-    if name == "README.md" or path in ("CLAUDE.md", "START-HERE.md", "LICENSE.md") or ("/" not in path and name.startswith("_")):
+    if name == "README.md" or path in ("CLAUDE.md", "START-HERE.md", "LICENSE.md") or name.startswith("_"):
         return False
     if path.startswith("skills/"):
         return False

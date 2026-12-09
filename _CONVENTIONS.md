@@ -54,3 +54,8 @@ The rules every chat, skill and scheduled job follows. Read before writing anyth
 21. **Numbers come from the checker** (`python3 systems/simonides-checks.py all`), never from counting by eye.
 22. **One job, one scheduled task.** Change the task you have; never add a second one beside it. The vault holds the prompt; the task is a copy.
 23. **The explainer stays current.** Whenever something new is added to the system, add a plain line to [[_EXPLAINER]] in the same session.
+
+## 9. More than one Claude project, and thread records
+24. **One brain, many projects.** You can run one Claude project or several (for example one per business, plus one for personal life). Every project gets the same instructions from _PROJECT_INSTRUCTIONS.md and reads this same vault. Never keep a second copy of the brain inside a project.
+25. **Thread records.** A project cannot see another project's chats; the vault is the one thing they all read. So a chat that produces something lasting (a decision, a deliverable, a change to how something works) writes one short record before it finishes, and updates the same file if the chat carries on. A quick question writes nothing. Where: `records/claude-threads/<project>/<YYYY-MM-DD>-<chat-title>.md`, folder name in kebab-case, date the day the chat started. Copy `records/claude-threads/_thread-record-template.md`.
+26. **The record points; the notes hold.** Facts still go on their notes and decisions in records/decisions-log.md; the record says which chat did it and links there. One file per chat, and a chat edits only its own file. `python3 systems/claude-threads.py list` shows them all; the daily tidy rebuilds `records/claude-threads/index.md` from them.
