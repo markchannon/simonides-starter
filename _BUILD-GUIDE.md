@@ -150,29 +150,30 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 **Done when.** You ask "how would you file a new client called Sam?" and Claude answers with the folder, the file name and the frontmatter, without you explaining.
 
-## Recipe 3: teach every chat where the brain is
+## Recipe 3: create your Simonides project
 
-**Where.** Code tab first (Local, your Simonides folder), then the Claude app: Projects to create the project, Customize to install the skill. Each step says which.
+**Where.** Starts in the Code tab (Local, your Simonides folder). Then you leave it: step 3 creates your Simonides project in the Claude app, and the rest of this recipe, and every recipe after it, happens inside that project.
 
-**Why.** The folder is useless if a chat does not know it exists. Three small pieces, all already in the kit, make every chat, every project and every Code session find it on their own.
+**Why.** The folder is useless if a chat does not know it exists. This recipe gives your brain a home in the Claude app, a project, so every chat or thread you start there is wired to it. It also gives the Code tab the same map.
 
 **You need.** Recipes 1 and 2.
 
 **Steps**
-1. Get the project text ready. In the Code tab (Local, Simonides folder), say:
+1. **In the Code tab: get the project text.** Say:
 
 > **Say to Claude:** Show me the text in ~/Simonides/_PROJECT_INSTRUCTIONS.md that goes into a Claude project's Instructions, exactly as it is, ready for me to copy.
 
-2. In the Claude app, open Projects in the sidebar and create a new project called Simonides. Open its Instructions and paste the text in. It tells every chat in the project where your brain is, on your computer or on GitHub when no computer is attached.
-3. Connect the folder to the project too: open the project's Context panel, click +, and add the existing Simonides folder. If your app has the newer Projects, with threads and a coordinator: paste the text into Project settings → Memory → Project instructions instead, and add your simonides repository under Context. Threads run in the cloud and clone it from GitHub; to let a thread work in the folder on your computer, turn on "Let your phone and claude.ai start sessions here" in the desktop app (Settings → Claude Code) and add the Simonides folder there.
-4. Install the capture skill, so "remember this" always does the same thing. Say:
-
-> **Say to Claude:** Package ~/Simonides/skills/remember-this as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
-
-5. Follow the clicks Claude gives you (skills live under Customize → Skills; in the newest layout, Plugins in the sidebar, then Add, then Upload). Code execution must be on too, in Settings → Capabilities. Skills are global: installed once, they work in every chat and project. From here on, work in a fresh chat inside the Simonides project.
-6. Give the Code tab the same map. In the Code tab (your computer, Simonides folder), say:
+2. **Still in the Code tab: give it the same map.** Say:
 
 > **Say to Claude:** Copy the block between the two --- lines in ~/Simonides/_CLAUDE-CODE.md into ~/.claude/CLAUDE.md, keeping anything already in that file and replacing only an older copy of this block. Show me the result.
+
+3. **Create your project: leave the Code tab and go to Projects in the Claude app.** Click Projects in the sidebar, then New project, and name it Simonides. Paste the text from step 1 into its instructions: in a classic project, the Instructions field; in the newer Projects, Project settings → Memory → Project instructions. This project is your home from now on. From recipe 4, every recipe happens inside it.
+4. **In the project: connect your brain.** In a classic project, open its Context panel, click + and add the Simonides folder. In the newer Projects, add your simonides repository under Context; threads run in the cloud and clone it from GitHub. To let a thread work in the folder on your computer as well, turn on "Let your phone and claude.ai start sessions here" in the desktop app (Settings → Claude Code) and add the Simonides folder there.
+5. **In a chat or thread inside the project: install the capture skill.** It makes "remember this" always do the same thing. Say:
+
+> **Say to Claude:** Package skills/remember-this from my Simonides as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
+
+   Follow the clicks Claude gives you (skills live under Customize → Skills; in the newest layout, Plugins in the sidebar, then Add, then Upload). Code execution must be on too, in Settings → Capabilities. Skills are global: installed once, they work in every chat and project.
 
 **Done when.** You open a brand new chat or thread in the Simonides project, ask "what is in my Simonides and what are its rules?" and it reads the folder without being told where it is.
 
