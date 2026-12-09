@@ -26,4 +26,4 @@ _Starter text from the Simonides starter kit. Claude rewrites it in recipe 5 and
 
 **Code projects.** Websites, apps and tools I build in a coding tool live in their own GitHub repositories, listed in systems/code-projects.md. The daily tidy reads what changed in each one and shows it on my Daily page, with a question when it cannot see one.
 
-**The one-minute version.** [Claude writes this in recipe 5.]
+**The short version.** [Claude writes this in recipe 5.]

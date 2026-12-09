@@ -7,7 +7,7 @@ This repository holds no one's personal data. It is the empty structure: folders
 ## Start
 1. Click **Use this template**, then **Create a new repository**. Name it `simonides`, choose **Private**, and create it. Keep your copy private: it will hold your life and work.
 2. Open **Simonides: The Complete Guide** at "Start here", as a page (https://claude.ai/artifact/V17eykRieJ1eWN8TQVRn2T) or in this repository as [_BUILD-GUIDE.md](_BUILD-GUIDE.md). It has the one message that puts your copy on your computer and makes it yours.
-3. Then follow the recipes in order, starting each one's chat with the guide's kickoff prompt.
+3. Then follow the recipes in order, starting each one with the guide's kickoff prompt, in the place its "Where" line names.
 
 You do not need to write code. You talk to Claude; Claude does the technical parts. Every step in the guide has the exact words to send.
 

@@ -51,7 +51,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - When a step says "in the Code tab", open the Claude desktop app and click Code at the top (beside Chat). That is Claude Code, where Claude can run steps on your computer. Under the message box, set the environment to Local (not Cloud) and pick your Simonides folder, so the work lands on your machine.
 - Claude will sometimes ask a question or ask you to approve something (a sign-in, a permission, a file). That is normal. Answer it and carry on.
 - A recipe is finished when its "Done when" check passes. Tick it off and move on.
-- Until recipe 5 sets up the automatic sync, end each recipe chat by saying "commit and push my Simonides", so GitHub always has your latest notes.
+- Until recipe 5 sets up the automatic sync, end each recipe by saying "commit and push my Simonides", so GitHub always has your latest notes.
 
 **Get the starter kit.** This is the only way in. The kit is an empty Simonides with every part already in place: the folders, the rules, the skills, the daily tidy prompt, the daily page with sample data, the checker, the sync script and this guide. It holds nobody's personal data. You copy it once, then the recipes make each part yours.
 
@@ -59,7 +59,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 2. In the Claude app, open Customize → Connectors (claude.ai/customize/connectors), add GitHub, sign in and allow access to your new simonides repository. Cloud chats and scheduled jobs reach your notes through this.
 3. In the Code tab, choose your own computer (Local) and your home folder, and say:
 
-> **Say to Claude:** First check that my GitHub repository [your-github-username]/simonides is private; if it is public, stop and give me the clicks to make it private. Then clone it to ~/Simonides. If this computer needs git or a GitHub sign-in first, set them up without an administrator password (the Mac's own pop-up installs the command line tools; the GitHub CLI can go in my home folder and sign me in through the browser) and give me the exact clicks; I do not use a terminal. Then read ~/Simonides/_BUILD-GUIDE.md and ~/Simonides/START-HERE.md and personalise the kit: ask me for my worlds (the areas of my life and work I want notes grouped by, for example personal, work, side-project), my time zone, and any client folders I want kept off every page. Fill in my GitHub username, worlds, time zone and today's date wherever the kit has a square-bracket blank for them, and leave the other blanks (the page link, the one-minute version, the Installed dates) for the recipes that fill them. Add the client folders to the PRIVATE list in systems/simonides-daily-dashboard/vault-tree.py, commit and push, and show me what changed.
+> **Say to Claude:** First check that my GitHub repository [your-github-username]/simonides is private; if it is public, stop and give me the clicks to make it private. Then clone it to ~/Simonides. If this computer needs git or a GitHub sign-in first, set them up without an administrator password (the Mac's own pop-up installs the command line tools; the GitHub CLI can go in my home folder and sign me in through the browser) and give me the exact clicks; I do not use a terminal. Then read ~/Simonides/_BUILD-GUIDE.md and ~/Simonides/START-HERE.md and personalise the kit: ask me for my worlds (the areas of my life and work I want notes grouped by, for example personal, work, side-project), my time zone, and any client folders I want kept off every page. Fill in my GitHub username, worlds, time zone and today's date wherever the kit has a square-bracket blank for them, and leave the other blanks (the page link, the short version, the Installed dates) for the recipes that fill them. Add the client folders to the PRIVATE list in systems/simonides-daily-dashboard/vault-tree.py, commit and push, and show me what changed.
 
 4. Go to recipe 1. It starts in the Code tab on your Simonides folder; send the kickoff prompt below there first.
 
@@ -67,7 +67,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 > **Say to Claude:** I am building my Simonides, a second brain for Claude, from the starter kit, by following _BUILD-GUIDE.md in my Simonides. Read it first. We are on recipe [number]. Walk me through it one step at a time: do the technical parts yourself, give me the exact clicks for anything only I can do, ask me only for my own details, and tell me when the recipe's "Done when" check passes. The kit already holds the files the recipes use: check them and make them mine, and never create a second copy of anything. Never skip a step, and never invent your own folder names or rules.
 
-**The one rule that makes it work.** Claude pays the structure tax, not you. Strong structure from day one, invisible to you, done by Claude in seconds.
+**The one rule that makes it work.** Claude pays the structure tax, not you. Strong structure from day one, invisible to you, done by Claude.
 
 ## Ingredients: what you need before you start
 
@@ -82,7 +82,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 **Habits**
 - Say "remember this" the moment something matters. Capture is the whole game.
-- Start a fresh chat when one gets long. The brain holds the state; a new chat catches up from the files.
+- Start a fresh chat or thread when one gets long. The brain holds the state; a new one catches up from the files.
 
 **Words you will meet (plain versions)**
 - Simonides, or the vault: your folder of notes. Same thing.
@@ -173,12 +173,12 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 > **Say to Claude:** Package skills/remember-this from my Simonides as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
 
-   Follow the clicks Claude gives you (skills live under Customize → Skills; in the newest layout, Plugins in the sidebar, then Add, then Upload). Code execution must be on too, in Settings → Capabilities. Skills are global: installed once, they work in every chat and project.
+   Follow the clicks Claude gives you (skills live under Customize → Skills; in the newest layout, Plugins in the sidebar, then Add, then Upload plugin). Code execution must be on too: Settings → Capabilities → "Code execution and file creation", called "Create and edit files" in the newer Settings. Skills are global: installed once, they work in every chat and project.
 
 **Done when.** You open a brand new chat or thread in the Simonides project, ask "what is in my Simonides and what are its rules?" and it reads the folder without being told where it is.
 
 **Later, when your work grows: more than one project.** Optional. One Simonides project is enough to start. When your chats get crowded, give each big area of your life its own project (for example one per business, plus one for personal), all reading the same brain. Keep it to a handful; a project per company or life area changes rarely, a project per product changes often.
-1. Create the new project, paste the same text from ~/Simonides/_PROJECT_INSTRUCTIONS.md into its Instructions, and add the same Simonides folder in its Context panel. In the Code tab or a cloud chat, attach your simonides repository instead.
+1. Create the new project the same way as step 3 above: paste the same text from _PROJECT_INSTRUCTIONS.md into its instructions, then connect the same brain as in step 4 (the Simonides folder in a classic project's Context panel, or your simonides repository under Context in the newer Projects).
 2. That is all. A project cannot see another project's chats, so the instructions already tell every chat to leave a short thread record in records/claude-threads/ when it finishes something lasting. The daily tidy (recipe 7) keeps an index of them, so any project can ask "what did my other projects do this week?"
 
 > **Say to Claude:** Read records/claude-threads/index.md and _CONVENTIONS.md section 9 in my Simonides. Tell me in plain words what my other Claude projects have produced recently, grouped by project, and link the records.
@@ -244,7 +244,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 4. Cloud chats already know what to do with no computer attached: the project text you pasted in recipe 3 tells them to clone your repository from GitHub.
 5. Make the explainer yours. _EXPLAINER.md is the plain-words description of your system that you keep current from now on. Say:
 
-> **Say to Claude:** Update _EXPLAINER.md for my Simonides: my worlds, my computers, how my notes stay in sync, and write the one-minute version at the end (it is a blank in the kit). Keep it plain enough to read to someone non-technical.
+> **Say to Claude:** Update _EXPLAINER.md for my Simonides: my worlds, my computers, how my notes stay in sync, and write the short version at the end (it is a blank in the kit). Keep it plain enough to read to someone non-technical.
 
 **Done when.** Add a line to a note, wait five minutes, see it on github.com. Then the reverse: edit a note on GitHub's website, wait five minutes, see it in your folder.
 
@@ -262,7 +262,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 3. The kit already holds the skill contract (_SKILL-TEMPLATE.md: every skill reads its content from your Simonides and never keeps copies) and the list of your skills (_SKILLS.md). Nothing to write.
 4. Install the writer skill, which drafts in your voice from the notes you made in recipe 4. Say:
 
-> **Say to Claude:** Package ~/Simonides/skills/writer as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
+> **Say to Claude:** Package skills/writer from my Simonides as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
 
 5. Every new skill after this starts the same way: "Using _SKILL-TEMPLATE.md, build me a skill called [name] that [does what] when I say [trigger phrase]. Save its source in skills/[name]/, add it to _SKILLS.md and package it so I can install it." Install it and test the phrase.
 
@@ -277,11 +277,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 **You need.** Recipe 5.
 
 **Steps**
-1. List your code projects, if you have any: websites, apps or tools you build in a coding tool (Claude Code, Lovable or anything else), each in its own GitHub repository. The daily tidy will read what changed in each one every morning and show it on your daily page under Code projects. No code projects? Skip to step 2. In a chat in your Simonides project, say:
+1. List your code projects, if you have any: websites, apps or tools you build in a coding tool (Claude Code, Lovable or anything else), each in its own GitHub repository. The daily tidy will read what changed in each one every morning and show it on your daily page under Code projects. No code projects? Skip to step 2. In a chat or thread in your Simonides project, say:
 
 > **Say to Claude:** Fill in the table in systems/code-projects.md in my Simonides: one row per code repository I have on GitHub (a website, an app, a tool), with its owner, its name, what it is in one line, what it was built with and its live address if it has one. Find what you can through my GitHub connector and ask me for the rest. Commit when done.
 
-2. One thing first, because it is the step that breaks most often. A scheduled task runs in the cloud and can only reach the GitHub repositories listed on it. So create every task from a fresh chat in your Simonides project that has the repositories attached, and start that chat like this (approve GitHub when Claude asks). You can check or change a task's repositories any time: claude.ai/code → Scheduled tasks → open the task → Edit → Repository. If Claude says it cannot attach repositories or create scheduled tasks in that chat, ask it where in the app it can, and do this recipe there.
+2. One thing first, because it is the step that breaks most often. A scheduled task runs in the cloud and can only reach the GitHub repositories listed on it. So create every task from a fresh chat or thread in your Simonides project that has the repositories attached, and start it like this (approve GitHub when Claude asks). You can check or change a task's repositories any time: claude.ai/code → Scheduled tasks → open the task → Edit → Repository. If Claude says it cannot attach repositories or create scheduled tasks in that chat, ask it where in the app it can, and do this recipe there.
 
 > **Say to Claude:** Attach my GitHub repository [your-github-username]/simonides to this chat with push access, and every repository listed in systems/code-projects.md with read access. I am about to create scheduled tasks that need them.
 
@@ -297,7 +297,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 > **Say to Claude:** Check the daily tidy line in systems/workflows-and-automations.md matches the task you just made (its name, when it runs, what it reads and what it writes) and correct it if not.
 
-6. Add a sync for each app you connected, so the brain stays current without you. In a chat with the repository attached, say:
+6. Add a sync for each app you connected, so the brain stays current without you. In the same chat or thread, with the repository attached, say:
 
 > **Say to Claude:** Create a scheduled task called "[app] daily sync" that runs every day at 08:25 my time, before the tidy. Each run: clone [your-github-username]/simonides; use the [app] connector to read what changed since the last run ([what matters, for example new meetings, open tasks, this week's goals]); write a current snapshot onto the overview page for that world; append the history to records/[app]/; append a short account to today's daily note under your own heading, with anything that needs me under a "Needs you" line, one plain question each; commit and push to main (never a side branch). Save the prompt into systems/ with a version number and add the task to systems/workflows-and-automations.md.
 
@@ -318,11 +318,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 **You need.** Recipe 7 running. The page is already in your kit, showing sample data.
 
 **Steps**
-1. Publish the page. In a chat in your Simonides project, say:
+1. Publish the page. In a chat or thread in your Simonides project, say:
 
 > **Say to Claude:** Publish systems/simonides-daily-dashboard/simonides-daily.html from my Simonides as an artifact, private to me, with the page's database switched on (it keeps the answers I save on the page). Then write the page's link into the "Page link" line of systems/simonides-daily-dashboard/tidy-task-prompt.md and into projects/artifacts-index.md, and commit.
 
-2. Claude will ask you to approve switching on the page's database the first time; say yes. If a long chat refuses to publish it, open a fresh chat in the project and say "publish my Simonides Daily page with its database switched on". Only you (and anyone you give edit access) can write to it, and nobody can open the page unless you share it. Keep it that way: the page carries your notes, so never share its link or make it public.
+2. Claude will ask you to approve switching on the page's database the first time; say yes. If a long chat refuses to publish it, start a fresh chat or thread in the project and say "publish my Simonides Daily page with its database switched on". Only you (and anyone you give edit access) can write to it, and nobody can open the page unless you share it. Keep it that way: the page carries your notes, so never share its link or make it public.
 3. Pin the page in the Claude sidebar, so it is one click every morning. It has a side menu of seven sections: Needs you, From my apps, Done for you, What ran, Code projects, Inventory (a searchable tree of your notes, which open inside the page) and How it works. Press [ to open or close the menu, and the number keys 1 to 7 to jump between sections.
 4. Nothing else to set up. The tidy's page steps switch on by themselves now that the link is filled in: from tomorrow morning it replaces the sample data with yours, fills the searchable tree of your notes, and files the answers you saved the day before. People notes, organisation notes and anything private never go on the page.
 5. Answer on the page. Under every item in Needs you there is an answer box: Yes / No / Nearly for questions, Done / Not yet / Skip it for things you have to do, a one-line box otherwise. Save, and the next morning's tidy files your answer into the right note and moves the item to Done.
@@ -370,11 +370,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 2. Answer the confirm queue. Anything Claude has guessed about you is tagged #provisional, and the tidy gathers every one into systems/confirm-queue.md each morning; its count shows on your daily page. Open it now and then and answer yes, no or nearly, per item or per group. Claude changes the note the guess came from, never the queue.
 3. Bring the explainer up to date with everything you have set up since recipe 5. Say:
 
-> **Say to Claude:** Update _EXPLAINER.md so it covers everything my Simonides does now, in plain words: each scheduled job and what it does, what the Daily page shows and how answering on it works, my skills and connectors, the checker, the confirm queue and the monthly audit. Keep the one-minute version at the end current too.
+> **Say to Claude:** Update _EXPLAINER.md so it covers everything my Simonides does now, in plain words: each scheduled job and what it does, what the Daily page shows and how answering on it works, my skills and connectors, the checker, the confirm queue and the monthly audit. Keep the short version at the end current too.
 
 4. The monthly audit is already in the tidy. It starts once you have a month of daily notes; from then on, on the 2nd of each month it reads every note against what is true today, fixes stale facts in place, never deletes, and puts the questions only you can answer under Needs you (kept in records/audit-open-items.md). Nothing to set up; answer its questions when they appear.
 
-**Done when.** The tidy's report quotes the checker's numbers and the confirm queue's count (zero is fine on a new Simonides), and you can read the explainer's one-minute version out loud to someone and it makes sense.
+**Done when.** The tidy's report quotes the checker's numbers and the confirm queue's count (zero is fine on a new Simonides), and you can read the explainer's short version out loud to someone and it makes sense.
 
 ## Serve: the daily loop
 
@@ -387,7 +387,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - "Remember this" whenever something matters. An email, a decision, a story, a contact, a piece of research.
 - "What do I know about X" before any meeting or piece of writing.
 - "Write it in my voice", "use my method", "for my [business]": tell Claude to use the brain and it will.
-- Start a fresh chat when one gets long. The brain holds the state.
+- Start a fresh chat or thread when one gets long. The brain holds the state.
 
 **Night**
 - Nothing. The daily note records the day; the tidy checks it in the morning.
