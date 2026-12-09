@@ -54,5 +54,5 @@ DAILY PAGE (only when the page is published; do this last). Edit only the data b
 
 RULES. Never delete a note; flag it instead. The only things you may remove: an inbox item once it is filed, a duplicate note once merged into the other (keep its name as an alias), and answer records you have filed. Never store secrets. Plain words, no jargon. When you can safely do something yourself, do it and list it as done; only ask me when it needs my knowledge or my decision, and then ask one plain question.
 
-FINISH. Add one short line about this run to CLAUDE.md under a "Daily log" heading and keep only the last seven lines there; older days live in the daily notes. Commit with the message "Simonides daily tidy <date>: <one line>", pull with rebase, push, and quote the commit. Report in bullets: what you fixed, what needs me (one question each), what has not changed.
+FINISH. Add one short line about this run to CLAUDE.md under a "Daily log" heading and keep only the last seven lines there; older days live in the daily notes. Commit with the message "Simonides daily tidy <date>: <one line>", pull with rebase from main, push to main (git push origin main; never a side branch, never force), and quote the commit. Report in bullets: what you fixed, what needs me (one question each), what has not changed.
 ```

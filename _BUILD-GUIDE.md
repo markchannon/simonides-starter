@@ -48,7 +48,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - Anything in [square brackets] is yours to fill in before you send, like [your-github-username].
 - Get the starter kit first (below), then do the recipes in order. Each one starts with what it needs from the ones before.
 - From recipe 4 on, start each recipe in a fresh chat inside your Simonides project (recipe 3 creates it). The brain holds what was done; a fresh chat catches up from the files.
-- When a step says "in the Code tab", open the Code tab in the Claude desktop app, choose your own computer (Local, not the cloud) and pick your Simonides folder, so the work lands on your machine.
+- When a step says "in the Code tab", open the Claude desktop app and click Code at the top (beside Chat). That is Claude Code, where Claude can run steps on your computer. Under the message box, set the environment to Local (not Cloud) and pick your Simonides folder, so the work lands on your machine.
 - Claude will sometimes ask a question or ask you to approve something (a sign-in, a permission, a file). That is normal. Answer it and carry on.
 - A recipe is finished when its "Done when" check passes. Tick it off and move on.
 - Until recipe 5 sets up the automatic sync, end each recipe chat by saying "commit and push my Simonides", so GitHub always has your latest notes.
@@ -56,7 +56,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 **Get the starter kit.** This is the only way in. The kit is an empty Simonides with every part already in place: the folders, the rules, the skills, the daily tidy prompt, the daily page with sample data, the checker, the sync script and this guide. It holds nobody's personal data. You copy it once, then the recipes make each part yours.
 
 1. Sign in to github.com (a free account is enough). Open [github.com/markchannon/simonides-starter](https://github.com/markchannon/simonides-starter), click "Use this template", then "Create a new repository". Name it simonides, choose Private (never Public: it will hold your life and work), and click Create repository.
-2. In the Claude desktop app, open Settings → Connectors → GitHub, sign in and allow access to your new simonides repository. Cloud chats and scheduled jobs reach your notes through this.
+2. In the Claude app, open Customize → Connectors (claude.ai/customize/connectors), add GitHub, sign in and allow access to your new simonides repository. Cloud chats and scheduled jobs reach your notes through this.
 3. In the Code tab, choose your own computer (Local) and your home folder, and say:
 
 > **Say to Claude:** First check that my GitHub repository [your-github-username]/simonides is private; if it is public, stop and give me the clicks to make it private. Then clone it to ~/Simonides. If this computer needs git or a GitHub sign-in first, set them up without an administrator password (the Mac's own pop-up installs the command line tools; the GitHub CLI can go in my home folder and sign me in through the browser) and give me the exact clicks; I do not use a terminal. Then read ~/Simonides/_BUILD-GUIDE.md and ~/Simonides/START-HERE.md and personalise the kit: ask me for my worlds (the areas of my life and work I want notes grouped by, for example personal, work, side-project), my time zone, and any client folders I want kept off every page. Fill in my GitHub username, worlds, time zone and today's date wherever the kit has a square-bracket blank for them, and leave the other blanks (the page link, the one-minute version, the Installed dates) for the recipes that fill them. Add the client folders to the PRIVATE list in systems/simonides-daily-dashboard/vault-tree.py, commit and push, and show me what changed.
@@ -105,7 +105,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - Script: a small program that does one job; the kit has a few, and Claude runs them for you. You never edit them.
 - Log: a file where a background job writes what it did, so you can check it.
 - Project: a saved setup in Claude so every chat inside it starts wired to your brain.
-- Code tab: the part of the Claude desktop app where Claude can run steps on your computer.
+- Code tab: Code at the top of the Claude desktop app, beside Chat. It runs Claude Code, which can run steps on your computer (Local) or in the cloud (Cloud).
 - Connector: a plug that lets Claude read and act in another app.
 - Skill: a saved procedure Claude follows when you say a trigger phrase.
 - Scheduled task: a saved instruction that runs on a timer in the cloud.
@@ -157,12 +157,12 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 > **Say to Claude:** Show me the text in ~/Simonides/_PROJECT_INSTRUCTIONS.md that goes into a Claude project's Instructions, exactly as it is, ready for me to copy.
 
 2. In the Claude app, open Projects in the sidebar and create a new project called Simonides. Open its Instructions and paste the text in. It tells every chat in the project where your brain is, on your computer or on GitHub when no computer is attached.
-3. Connect the folder to the project too: open the project's Context panel, click +, and add the existing Simonides folder.
+3. Connect the folder to the project too: open the project's Context panel, click +, and add the existing Simonides folder. If your app has the newer Projects, with threads and a coordinator: paste the text into Project settings → Memory → Project instructions instead, and add your simonides repository under Context. Threads run in the cloud and clone it from GitHub; to let a thread work in the folder on your computer, turn on "Let your phone and claude.ai start sessions here" in the desktop app (Settings → Claude Code) and add the Simonides folder there.
 4. Install the capture skill, so "remember this" always does the same thing. Say:
 
 > **Say to Claude:** Package ~/Simonides/skills/remember-this as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
 
-5. Follow the clicks Claude gives you (skills live under Settings → Capabilities). Skills are global: installed once, they work in every chat and project. From here on, work in a fresh chat inside the Simonides project.
+5. Follow the clicks Claude gives you (skills live under Customize → Skills; in the newest layout, Plugins in the sidebar, then Add, then Upload). Code execution must be on too, in Settings → Capabilities. Skills are global: installed once, they work in every chat and project. From here on, work in a fresh chat inside the Simonides project.
 6. Give the Code tab the same map. In the Code tab (your computer, Simonides folder), say:
 
 > **Say to Claude:** Copy the block between the two --- lines in ~/Simonides/_CLAUDE-CODE.md into ~/.claude/CLAUDE.md, keeping anything already in that file and replacing only an older copy of this block. Show me the result.
@@ -243,7 +243,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 **You need.** Recipe 5, and one tool you would like Claude to reach.
 
 **Steps**
-1. Connect the apps you already use. In the Claude desktop app, Settings → Connectors: calendar, email, GitHub, Notion, whatever you live in. Each one is a sign-in, not a setup.
+1. Connect the apps you already use. In the Claude app, Customize → Connectors (claude.ai/customize/connectors): calendar, email, GitHub, Notion, whatever you live in. Each one is a sign-in, not a setup.
 2. If you have your own app, ask its developer (or Claude in the Code tab) whether it has a Claude connector. With one, Claude can read and act in that app from any chat: for a task app, read your goals and create tasks.
 3. The kit already holds the skill contract (_SKILL-TEMPLATE.md: every skill reads its content from your Simonides and never keeps copies) and the list of your skills (_SKILLS.md). Nothing to write.
 4. Install the writer skill, which drafts in your voice from the notes you made in recipe 4. Say:
@@ -265,7 +265,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 > **Say to Claude:** Fill in the table in systems/code-projects.md in my Simonides: one row per code repository I have on GitHub (a website, an app, a tool), with its owner, its name, what it is in one line, what it was built with and its live address if it has one. Find what you can through my GitHub connector and ask me for the rest. Commit when done.
 
-2. One thing first, because it is the step that breaks most often. A scheduled task gets its GitHub access from the chat it was created in, and editing the task later does not add access. So create every task from a fresh chat in your Simonides project that has the repositories attached, and start that chat like this (approve GitHub when Claude asks). If Claude says it cannot attach repositories or create scheduled tasks in that chat, ask it where in the app it can, and do this recipe there.
+2. One thing first, because it is the step that breaks most often. A scheduled task runs in the cloud and can only reach the GitHub repositories listed on it. So create every task from a fresh chat in your Simonides project that has the repositories attached, and start that chat like this (approve GitHub when Claude asks). You can check or change a task's repositories any time: claude.ai/code → Scheduled tasks → open the task → Edit → Repository. If Claude says it cannot attach repositories or create scheduled tasks in that chat, ask it where in the app it can, and do this recipe there.
 
 > **Say to Claude:** Attach my GitHub repository [your-github-username]/simonides to this chat with push access, and every repository listed in systems/code-projects.md with read access. I am about to create scheduled tasks that need them.
 
@@ -283,13 +283,13 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 6. Add a sync for each app you connected, so the brain stays current without you. In a chat with the repository attached, say:
 
-> **Say to Claude:** Create a scheduled task called "[app] daily sync" that runs every day at 08:25 my time, before the tidy. Each run: clone [your-github-username]/simonides; use the [app] connector to read what changed since the last run ([what matters, for example new meetings, open tasks, this week's goals]); write a current snapshot onto the overview page for that world; append the history to records/[app]/; append a short account to today's daily note under your own heading, with anything that needs me under a "Needs you" line, one plain question each; commit and push. Save the prompt into systems/ with a version number and add the task to systems/workflows-and-automations.md.
+> **Say to Claude:** Create a scheduled task called "[app] daily sync" that runs every day at 08:25 my time, before the tidy. Each run: clone [your-github-username]/simonides; use the [app] connector to read what changed since the last run ([what matters, for example new meetings, open tasks, this week's goals]); write a current snapshot onto the overview page for that world; append the history to records/[app]/; append a short account to today's daily note under your own heading, with anything that needs me under a "Needs you" line, one plain question each; commit and push to main (never a side branch). Save the prompt into systems/ with a version number and add the task to systems/workflows-and-automations.md.
 
 7. Add anything else that repeats, the same way: a weekly content refresh, a monthly bookkeeping run, a watch on a topic you care about, or a publishing run that posts finished articles to your website on a dated schedule (the schedule is a table in Simonides and each run marks its row published). The pattern never changes:
 
-> **Say to Claude:** Create a scheduled task called "[name]" that runs [when]. Each run: clone [your-github-username]/simonides, [what it does, in plain words], write a short account into today's daily note under its own heading, commit and push. Never delete anything. Save the prompt into systems/ with a version number and add the task to systems/workflows-and-automations.md.
+> **Say to Claude:** Create a scheduled task called "[name]" that runs [when]. Each run: clone [your-github-username]/simonides, [what it does, in plain words], write a short account into today's daily note under its own heading, commit and push to main (never a side branch). Never delete anything. Save the prompt into systems/ with a version number and add the task to systems/workflows-and-automations.md.
 
-8. Three rules that save pain: never create a second task for a job that already has one (change the prompt file first, then update the task to match); never let a task delete a note; if a job ever reports that it cannot reach a repository (including a new code project you have just added to systems/code-projects.md), recreate it from a chat with every repository attached, using the saved prompt, then delete the old task.
+8. Three rules that save pain: never create a second task for a job that already has one (change the prompt file first, then update the task to match); never let a task delete a note; if a job ever reports that it cannot reach a repository (including a new code project you have just added to systems/code-projects.md), open the task's Edit screen and add that repository under Repository; if it is still refused, check the GitHub connector can see that repository.
 
 **Done when.** The test run reported back, the tidy runs again tomorrow morning on its own, you see its commit on github.com, and the daily note has a section from it.
 
@@ -379,7 +379,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 - Every asset you make in a chat (a deck, a page, a video, a tool) is filed in the vault in the same session, with its project. Claude has no library of files; the vault is the only place they can be found again.
 - Content goes in the vault, process goes in skills. When a skill "learns" something, ask which it is.
 - One job, one scheduled task. Change the task you have, never add a second one beside it. The vault holds the prompt; the task is a copy.
-- A scheduled task keeps the GitHub access of the chat it was created in. If a job loses access, recreate it from a chat with the repository attached; editing it will not fix it.
+- A scheduled task only reaches the repositories listed on it. If a job loses access, add the repository in the task's Edit screen (claude.ai/code → Scheduled tasks), and check the GitHub connector can still see it.
 - Numbers come from the checker, never from counting by eye.
 - Prefer the fix that works from any machine. Nothing should depend on one computer being on.
 - When the vault and anything else disagree, the vault wins and the other thing gets corrected.

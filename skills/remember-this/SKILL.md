@@ -8,7 +8,7 @@ description: Simonides capture and retrieval. Use when I say "remember this", "s
 One personal second brain: frictionless capture, fast retrieval, quality that holds up as it grows.
 
 ## The one vault
-- On my computer: ~/Simonides. In a cloud session with no computer attached: clone my private GitHub repository [your-github-username]/simonides (see _GIT.md) to /home/claude/simonides, treat that as the vault, and commit and push when done.
+- On my computer: ~/Simonides. In a cloud session with no computer attached: clone my private GitHub repository [your-github-username]/simonides (see _GIT.md) to /home/claude/simonides, treat that as the vault, and commit and push to main when done.
 - Always read and write that vault, whichever project or chat triggered the skill. Never create a second vault.
 - If the folder is empty or missing CLAUDE.md or _CONVENTIONS.md, stop and tell me. An empty folder means a failed clone or sync, not a fresh vault; never rebuild it.
 - On my computer the vault syncs itself every five minutes. After writing, just stop. Until the auto-sync is installed (recipe 5), commit and push after writing instead. If _SYNC-NEEDS-ATTENTION.md exists at the top of the vault, tell me before touching anything.
@@ -31,7 +31,7 @@ One personal second brain: frictionless capture, fast retrieval, quality that ho
 5. Add one line under the right heading in CLAUDE.md. Log the capture in today's daily note (read it first, append under `## Capture, HH:MM`).
 6. Decisions also go in records/decisions-log.md with a status; if it touches an earlier decision, play that back first.
 7. Anything inferred about me, rather than said by me, is tagged #provisional.
-8. Confirm in one or two lines what was saved and where. In a cloud session, commit and push and give the commit.
+8. Confirm in one or two lines what was saved and where. In a cloud session, commit and push to main and give the commit.
 
 ## Retrieving
 - Pinpoint → CLAUDE.md → the note → answer.
