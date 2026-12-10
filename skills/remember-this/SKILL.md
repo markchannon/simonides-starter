@@ -8,20 +8,22 @@ description: Simonides capture and retrieval. Use when I say "remember this", "s
 One personal second brain: frictionless capture, fast retrieval, quality that holds up as it grows.
 
 ## The one vault
-- On my computer: ~/Simonides. In a cloud session with no computer attached: clone my private GitHub repository [your-github-username]/simonides (see _GIT.md) to /home/claude/simonides, treat that as the vault, and commit and push to main when done.
+- On my computer: ~/Simonides. In a thread with my computer connected, use the connected ~/Simonides folder. In a cloud session with no computer attached: if my private GitHub repository [your-github-username]/simonides is not attached, attach it with push access; clone it (see _GIT.md) to /home/claude/simonides, treat that as the vault, and when done commit, pull with rebase from main and push to main (never a side branch).
 - Always read and write that vault, whichever project or chat triggered the skill. Never create a second vault.
 - If the folder is empty or missing CLAUDE.md or _CONVENTIONS.md, stop and tell me. An empty folder means a failed clone or sync, not a fresh vault; never rebuild it.
 - On my computer the vault syncs itself every five minutes. After writing, just stop. Until the auto-sync is installed (recipe 5), commit and push after writing instead. If _SYNC-NEEDS-ATTENTION.md exists at the top of the vault, tell me before touching anything.
 - CLAUDE.md (the index) and _CONVENTIONS.md (the rules) are authoritative. Read _CONVENTIONS.md first and follow it. Never keep copies of my rules in this skill.
 
 ## Whose knowledge is it? (ask before choosing a folder)
-- Someone else's (a study, article, book, podcast, another person's idea) → library/, one note per topic, with the source, the date and my take.
+- Someone else's (a study, article, book, podcast, another person's idea) → library/, one note per topic, with the source, the date, my take and how strong the evidence is (sample size, replication, what was not measured).
 - My own methods and "hows" → systems/ (listed in systems/frameworks.md).
 - My beliefs, voice, stories, ideas → context/.
 - What happened (meetings, talks, decisions) → records/.
 - A live piece of work → its folder in projects/.
 - People → people/; companies → organisations/.
 - One capture can split in two (what I read → library, what I built on it → systems), each linking to the other.
+- A post idea is not evidence: the hook goes to context/content-ideas.md, the source and its caveats stay in library/.
+- "Remember this" always means Simonides. Claude's own memory (in the app or a project) is not the brain: never file there instead.
 
 ## Capturing
 1. Search CLAUDE.md and the aliases for an existing or related note first. If one exists, tell me before filing: "I already have this ([[note]], updated <date>): add detail, correct it, or leave it?"

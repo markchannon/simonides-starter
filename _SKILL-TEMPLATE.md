@@ -29,4 +29,4 @@ Confirm in one or two lines what was made and where it was saved.
 
 ---
 
-After building: install the skill, add a row to _SKILLS.md, and test the trigger phrase.
+After building: save the skill (see _SKILLS.md for how), add a row to _SKILLS.md, and test the trigger phrase. The folder name must match the name line, or the upload is refused.

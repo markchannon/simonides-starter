@@ -171,9 +171,9 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 4. **In the project: connect your brain.** In a classic project, open its Context panel, click + and add the Simonides folder. In the newer Projects, add your simonides repository under Context; threads run in the cloud and clone it from GitHub. To let a thread work in the folder on your computer as well, turn on "Let your phone and claude.ai start sessions here" in the desktop app (Settings → Claude Code) and add the Simonides folder there.
 5. **In a chat or thread inside the project: install the capture skill.** It makes "remember this" always do the same thing. Say:
 
-> **Say to Claude:** Package skills/remember-this from my Simonides as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
+> **Say to Claude:** Turn skills/remember-this from my Simonides into a skill I can save. If you can offer it as a card I save, do that; if not, package it as a ZIP and give me the exact clicks. When it is saved, put today's date in the Installed column of _SKILLS.md.
 
-   Follow the clicks Claude gives you (skills live under Customize → Skills; in the newest layout, Plugins in the sidebar, then Add, then Upload plugin). Code execution must be on too: Settings → Capabilities → "Code execution and file creation", called "Create and edit files" in the newer Settings. Skills are global: installed once, they work in every chat and project.
+   Save it from the card, or follow the clicks Claude gives you (skills live under Customize → Skills; in the newest layout, Plugins in the sidebar, then Add, then Upload plugin). Code execution must be on too: Settings → Capabilities → "Code execution and file creation", called "Create and edit files" in the newer Settings. Skills are global: installed once, they work in every chat and project.
 
 **Done when.** You open a brand new chat or thread in the Simonides project, ask "what is in my Simonides and what are its rules?" and it reads the folder without being told where it is.
 
@@ -262,9 +262,9 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 3. The kit already holds the skill contract (_SKILL-TEMPLATE.md: every skill reads its content from your Simonides and never keeps copies) and the list of your skills (_SKILLS.md). Nothing to write.
 4. Install the writer skill, which drafts in your voice from the notes you made in recipe 4. Say:
 
-> **Say to Claude:** Package skills/writer from my Simonides as a skill I can install, and give me the exact clicks to add it. When it is installed, put today's date in the Installed column of _SKILLS.md.
+> **Say to Claude:** Turn skills/writer from my Simonides into a skill I can save. If you can offer it as a card I save, do that; if not, package it as a ZIP and give me the exact clicks. When it is saved, put today's date in the Installed column of _SKILLS.md.
 
-5. Every new skill after this starts the same way: "Using _SKILL-TEMPLATE.md, build me a skill called [name] that [does what] when I say [trigger phrase]. Save its source in skills/[name]/, add it to _SKILLS.md and package it so I can install it." Install it and test the phrase.
+5. Every new skill after this starts the same way: "Using _SKILL-TEMPLATE.md, build me a skill called [name] that [does what] when I say [trigger phrase]. Save its source in skills/[name]/, add it to _SKILLS.md and give it to me to save." Save it and test the phrase. To change a skill later, change its source in skills/ first, then save it again: the installed copy is a copy.
 
 **Done when.** One connector answers a live question ("what is on my calendar tomorrow?") and the writer skill drafts something in your voice from your Simonides without you pasting anything.
 
@@ -320,7 +320,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 **Steps**
 1. Publish the page. In a chat or thread in your Simonides project, say:
 
-> **Say to Claude:** Publish systems/simonides-daily-dashboard/simonides-daily.html from my Simonides as an artifact, private to me, with the page's database switched on (it keeps the answers I save on the page). Then write the page's link into the "Page link" line of systems/simonides-daily-dashboard/tidy-task-prompt.md and into projects/artifacts-index.md, and commit.
+> **Say to Claude:** Publish systems/simonides-daily-dashboard/simonides-daily.html from my Simonides as an artifact, private to me, with the page's database switched on (the db and user capabilities; it keeps the answers I save on the page). Then write the page's link into the "Page link" line of systems/simonides-daily-dashboard/tidy-task-prompt.md and into projects/artifacts-index.md, and commit.
 
 2. Claude will ask you to approve switching on the page's database the first time; say yes. If a long chat refuses to publish it, start a fresh chat or thread in the project and say "publish my Simonides Daily page with its database switched on". Only you (and anyone you give edit access) can write to it, and nobody can open the page unless you share it. Keep it that way: the page carries your notes, so never share its link or make it public.
 3. Pin the page in the Claude sidebar, so it is one click every morning. It has a side menu of seven sections: Needs you, From my apps, Done for you, What ran, Code projects, Inventory (a searchable tree of your notes, which open inside the page) and How it works. Press [ to open or close the menu, and the number keys 1 to 7 to jump between sections.
