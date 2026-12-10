@@ -264,7 +264,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 > **Say to Claude:** Turn skills/writer from my Simonides into a skill I can save. If you can offer it as a card I save, do that; if not, package it as a ZIP and give me the exact clicks. When it is saved, put today's date in the Installed column of _SKILLS.md.
 
-5. Every new skill after this starts the same way: "Using _SKILL-TEMPLATE.md, build me a skill called [name] that [does what] when I say [trigger phrase]. Save its source in skills/[name]/, add it to _SKILLS.md and give it to me to save." Save it and test the phrase. To change a skill later, change its source in skills/ first, then save it again: the installed copy is a copy.
+5. Every new skill after this starts the same way (_BUILDING-SKILLS.md in your kit is the full guide): "Using _SKILL-TEMPLATE.md and _BUILDING-SKILLS.md, build me a skill called [name] that [does what] when I say [trigger phrase]. Save its source in skills/[name]/, add it to _SKILLS.md and give it to me to save." Save it and test the phrase. To change a skill later, change its source in skills/ first, then save it again: the installed copy is a copy.
 
 **Done when.** One connector answers a live question ("what is on my calendar tomorrow?") and the writer skill drafts something in your voice from your Simonides without you pasting anything.
 
@@ -320,10 +320,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 **Steps**
 1. Publish the page. In a chat or thread in your Simonides project, say:
 
-> **Say to Claude:** Publish systems/simonides-daily-dashboard/simonides-daily.html from my Simonides as an artifact, private to me, with the page's database switched on (the db and user capabilities; it keeps the answers I save on the page). Then write the page's link into the "Page link" line of systems/simonides-daily-dashboard/tidy-task-prompt.md and into projects/artifacts-index.md, and commit.
+> **Say to Claude:** Publish systems/simonides-daily-dashboard/simonides-daily.html from my Simonides as an artifact, private to me, with the page's database switched on (the db and user capabilities; it keeps the answers I save on the page) and the desktop capability (it lets the page install itself as an app with its own icon). Then write the page's link into the "Page link" line of systems/simonides-daily-dashboard/tidy-task-prompt.md and into projects/artifacts-index.md, and commit.
 
 2. Claude will ask you to approve switching on the page's database the first time; say yes. If a long chat refuses to publish it, start a fresh chat or thread in the project and say "publish my Simonides Daily page with its database switched on". Only you (and anyone you give edit access) can write to it, and nobody can open the page unless you share it. Keep it that way: the page carries your notes, so never share its link or make it public.
 3. Pin the page in the Claude sidebar, so it is one click every morning. It has a side menu of seven sections: Needs you, From my apps, Done for you, What ran, Code projects, Inventory (a searchable tree of your notes, which open inside the page) and How it works. Press [ to open or close the menu, and the number keys 1 to 7 to jump between sections.
+   Optional: in the Claude desktop app, the page shows an "Install as app" button at the top right. Click it to get the page as its own app, with a brain icon, in your Dock or taskbar. Once installed, the button opens the app instead.
 4. Nothing else to set up. The tidy's page steps switch on by themselves now that the link is filled in: from tomorrow morning it replaces the sample data with yours, fills the searchable tree of your notes, and files the answers you saved the day before. People notes, organisation notes and anything private never go on the page.
 5. Answer on the page. Under every item in Needs you there is an answer box: Yes / No / Nearly for questions, Done / Not yet / Skip it for things you have to do, a one-line box otherwise. Save, and the next morning's tidy files your answer into the right note and moves the item to Done.
 6. Optional: if your task app has a connector, answers can create tasks straight away. Say:
@@ -358,7 +359,7 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 
 **Where.** A chat or thread in your Simonides project.
 
-**Why.** A brain that grows every day also drifts: a fact goes stale, a guess about you gets treated as true, a count is different every time Claude reads it. Four pieces keep it honest, and all four came with the kit: a checker, a confirm queue, a plain explainer and a monthly audit.
+**Why.** A brain that grows every day also drifts: a fact goes stale, a guess about you gets treated as true, a count is different every time Claude reads it. Five pieces keep it honest, and all five came with the kit: a checker, a confirm queue, a plain explainer, a monthly audit and tests for the capture skill.
 
 **You need.** Recipes 7 and 8 running.
 
@@ -373,6 +374,11 @@ _From nothing to a working second brain that Claude actually uses, start to fini
 > **Say to Claude:** Update _EXPLAINER.md so it covers everything my Simonides does now, in plain words: each scheduled job and what it does, what the Daily page shows and how answering on it works, my skills and connectors, the checker, the confirm queue and the monthly audit. Keep the short version at the end current too.
 
 4. The monthly audit is already in the tidy. It starts once you have a month of daily notes; from then on, on the 2nd of each month it reads every note against what is true today, fixes stale facts in place, never deletes, and puts the questions only you can answer under Needs you (kept in records/audit-open-items.md). Nothing to set up; answer its questions when they appear.
+5. Test the capture skill before you change it. The kit holds tests for remember-this in systems/skill-evals/remember-this-evals.md: fake captures, a fake password, a decision, research, then a cleanup that removes every test note. Whenever you change the skill, say:
+
+> **Say to Claude:** Run the tests in systems/skill-evals/remember-this-evals.md, then clean up and give me a table of pass or fail per case.
+
+   Only save the changed skill if every case passes.
 
 **Done when.** The tidy's report quotes the checker's numbers and the confirm queue's count (zero is fine on a new Simonides), and you can read the explainer's short version out loud to someone and it makes sense.
 

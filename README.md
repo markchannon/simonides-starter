@@ -21,12 +21,16 @@ You do not need to write code. You talk to Claude; Claude does the technical par
 | `_CLAUDE-CODE.md` | The same map for the Code tab. |
 | `_GIT.md` | How the folder and GitHub stay in sync. |
 | `_EXPLAINER.md` | What your Simonides is, in plain words. Claude keeps it current. |
-| `_SKILL-TEMPLATE.md`, `_SKILLS.md` | How skills are built, and the list of yours. |
+| `_USING-SIMONIDES.md` | The quick guide to using it day to day. |
+| `_UNDER-THE-HOOD.md` | How every part works, technically, with the why. |
+| `_SKILL-TEMPLATE.md`, `_BUILDING-SKILLS.md`, `_SKILLS.md` | How skills are built, and the list of yours. |
 | `skills/` | Two skills to install: remember-this and writer. |
 | `context/ people/ organisations/ projects/ records/ systems/ library/ daily/ _inbox/` | The folders, each with a one-line README. |
 | `systems/simonides-autosync/` | The background sync for your computer. |
 | `systems/simonides-daily-dashboard/` | The daily tidy prompt, the daily page and its tree script. |
 | `systems/simonides-checks.py` | The checker: every count comes from it. |
+| `systems/simonides-folder-links.py` | Links every working file from its project's status note; the daily tidy runs it. |
+| `systems/skill-evals/` | Tests for the remember-this skill. |
 | `LICENSE.md` | What you may and may not do with this kit. |
 
 ## Why the name

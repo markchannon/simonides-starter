@@ -18,7 +18,7 @@ The exact text the scheduled task "Simonides daily tidy" runs (recipe 7 of the g
 
 Two parts switch themselves on: answers and the daily page run once the page link above is a real link (they skip while it is still in square brackets), and the monthly audit starts once Simonides has a month of daily notes.
 
-## Prompt (version 3)
+## Prompt (version 4)
 
 ```text
 Run the daily tidy for my Simonides. This runs in the cloud; do not look for anything on my computer.
@@ -33,6 +33,7 @@ ANSWERS (only when the page is published; do this first). Read the "answers" col
 
 THE WORK. Read _CONVENTIONS.md and follow it. Then:
 1. Index: every note except daily notes and thread records is listed in CLAUDE.md with one line (thread records are listed by records/claude-threads/index.md, which CLAUDE.md lists once); add missing lines, remove lines for notes that no longer exist. Keep CLAUDE.md an index only, short lines, no content.
+1b. Folder file lists: run python3 systems/simonides-folder-links.py. It rewrites the generated "Files in this folder" list at the end of every project status note, one link per working file, so no file in a project folder is left unlinked. Mention it only when it changed something. A project folder with no status note (a note named like the folder) is skipped: ask me one question listing those folders, unless it is already open.
 2. Inbox: file everything in _inbox into the right folder as a proper note, then empty it.
 3. Frontmatter: every note has it, with a type from the list in _CONVENTIONS.md; fix what is missing. README.md files, CLAUDE.md, START-HERE.md, LICENSE.md, daily notes, everything in skills/ and the files at the top starting with _ are not notes; leave them out of this check and the index check.
 4. Links: fix wikilinks that point nowhere; link notes that nothing links to into their overview page.

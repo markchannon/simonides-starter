@@ -7,11 +7,12 @@ This is my second brain: one folder of plain-text notes, the private GitHub repo
 ## Start here
 - [[_CONVENTIONS]]: the rules every chat follows.
 - [[_EXPLAINER]]: what this is and how it works, in plain words.
+- [[_USING-SIMONIDES]]: the quick guide to using it day to day. [[_UNDER-THE-HOOD]]: how every part works, technically.
 - [[_BUILD-GUIDE]]: the guide this Simonides was built from.
 - [[_GIT]]: how the sync with GitHub works.
 - [[_PROJECT_INSTRUCTIONS]]: the text to paste into any Claude project that should use my brain.
 - [[_CLAUDE-CODE]]: the same map for the Code tab, installed as ~/.claude/CLAUDE.md.
-- [[_SKILLS]]: every skill, what it reads and writes. [[_SKILL-TEMPLATE]]: how new skills are built.
+- [[_SKILLS]]: every skill, what it reads and writes. [[_SKILL-TEMPLATE]] and [[_BUILDING-SKILLS]]: how new skills are built.
 - [[_TEMPLATE]]: the frontmatter every note starts with.
 
 ## Folder map
@@ -37,6 +38,8 @@ Context is my world · people and organisations are who I know · projects are w
 - [[frameworks]]: index of my methods.
 - [[confirm-queue]]: things Claude has guessed about me, waiting for me to confirm.
 - systems/simonides-checks.py: the checker. Every count comes from it.
+- systems/simonides-folder-links.py: keeps a "Files in this folder" list on every project status note; the daily tidy runs it.
+- [[remember-this-evals]]: the tests for the remember-this skill; run them before saving any change to it.
 - systems/claude-threads.py and records/claude-threads/index.md: what each chat produced, across all my Claude projects.
 - [[tidy-task-prompt]]: the exact prompt of the daily tidy task, with its version. The task is a copy.
 - systems/simonides-daily-dashboard/: my Daily page and its tree script.
